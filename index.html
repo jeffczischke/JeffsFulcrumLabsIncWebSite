@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fulcrum AI Labs — AI delivery that ships one workflow to production</title>
+<meta name="description" content="Fulcrum AI Labs embeds Forward Deployed Pods inside one operating workflow and ships the governed production system that runs it. Take the free 3-minute AI maturity assessment.">
+<!-- [PLACEHOLDER #4 — RJ]: set canonical + og:url when the domain is confirmed -->
+<link rel="canonical" href="https://fulcrumlabsinc.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fulcrum AI Labs — One workflow in. A production system out.">
+<meta property="og:description" content="A Forward Deployed Pod ships one bounded workflow to governed production on your stack — then hands you the keys. Free 3-minute AI maturity assessment.">
+<meta property="og:url" content="https://fulcrumlabsinc.com/">
+<!-- [PLACEHOLDER — OG image, requirements §6] -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Non-blocking font load (§6: no blocking third-party requests) -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Fulcrum AI Labs Inc.",
+  "url": "https://fulcrumlabsinc.com/",
+  "email": "jeff.czischke@fulcrumlabsinc.com",
+  "description": "Fulcrum AI Labs embeds Forward Deployed Pods inside one operating workflow and ships the governed production system that runs it.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Los Angeles",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "founder": [
+    {"@type": "Person", "name": "Jeff Czischke", "jobTitle": "Co-Founder, Client Strategy"},
+    {"@type": "Person", "name": "Robert Booth", "jobTitle": "Co-Founder, CTO"},
+    {"@type": "Person", "name": "Dushan", "jobTitle": "Co-Founder, Delivery Operations"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav aria-label="Main">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Fulcrum AI Labs home">
+      <!-- [PLACEHOLDER #1 — Dushan]: final logo/wordmark SVG -->
+      <span class="brand-mark">F</span>
+      <span class="brand-name">Fulcrum <span>AI Labs</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">What we do</a>
+      <a href="#pod">The Pod</a>
+      <a href="#platform">The system</a>
+      <a href="#proof">Proof</a>
+      <a href="#faq">FAQ</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#assessment" data-track="cta_nav_assessment">Check your AI maturity</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Fulcrum AI Labs · Los Angeles</span>
+      <h1>One workflow in.<br>A <em>production system</em> out.</h1>
+      <p class="lead">We embed a Forward Deployed Pod — Analyst, Designer, Developer, Orchestrator — inside one operating workflow. We ship the governed system that runs it, train your team, then hand you the keys.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact" data-track="cta_hero_scope">Scope a workflow</a>
+        <a class="btn btn-ghost" href="#assessment" data-track="cta_hero_assessment">Take the 3-minute maturity check</a>
+      </div>
+      <div class="hero-note">No transformation roadmap required. Start with one operating constraint.</div>
+    </div>
+    <aside class="hero-card" aria-label="Example workflows">
+      <h3>Workflows we ship to production</h3>
+      <div class="hw"><span class="dot"></span><div><b>Service ticket triage &amp; resolution</b><span>ITSM · Master Data Operations</span></div></div>
+      <div class="hw"><span class="dot"></span><div><b>Pricing &amp; exception clearing</b><span>Finance · Revenue Operations</span></div></div>
+      <div class="hw"><span class="dot"></span><div><b>Data validation &amp; integrity checks</b><span>MDM · Retail &amp; POS data</span></div></div>
+      <div class="hw"><span class="dot"></span><div><b>Invoice &amp; document matching</b><span>Shared Services · AP/AR</span></div></div>
+    </aside>
+  </div>
+  <!-- Track-record strip (board addition). Figures from the Fulcrum AI
+       Platform Framework 2026; attribution wording is a board red line —
+       founders confirm figures + framing before production DNS cutover. -->
+  <div class="track-strip">
+    <div class="track-in">
+      <div class="track-grid">
+        <div><b>490<i>+</i></b><span>automations shipped to production</span></div>
+        <div><b>325K<i>+</i></b><span>operating hours returned to the business</span></div>
+        <div><b>2,000<i>+</i></b><span>employees trained on working AI practice</span></div>
+        <div><b>17</b><span>business functions transformed</span></div>
+      </div>
+      <p class="track-attr">ACROSS OUR FOUNDING TEAM'S ENTERPRISE AUTOMATION CAREERS · REFERENCES AVAILABLE UNDER NDA</p>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== PROBLEM ===================== -->
+<section class="sec" id="problem">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Why AI initiatives stall</span>
+      <h2>The work isn't waiting for another strategy deck.</h2>
+      <p>Most enterprise AI programs don't fail on model quality. They fail on three delivery problems that compound each other.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><span class="kicker">01 · KNOWLEDGE</span><h3>The real process is invisible.</h3><p>Documentation describes policy; your operators run exceptions. Systems built from the documentation automate the wrong thing — confidently.</p></div>
+      <div class="card"><span class="kicker">02 · DECISIONS</span><h3>Decisions drift from delivery.</h3><p>Strategy, design, engineering, and the business owner run on different cycles. Every handoff adds interpretation. Every interpretation adds delay.</p></div>
+      <div class="card"><span class="kicker">03 · OWNERSHIP</span><h3>Software ships without an owner.</h3><p>A system goes live, the vendor leaves, and nobody inside the business can run, adapt, or trust it. Adoption dies quietly within a quarter.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES (3 pillars, 6 offerings nested) ===================== -->
+<section class="sec" id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">What we do</span>
+      <h2>Three ways in. One standard of delivery.</h2>
+      <p>Fulcrum combines process discovery, agentic automation delivery, and structured AI enablement — so the capability sticks after we leave.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <span class="kicker">PILLAR 01</span><h3>Discovery</h3>
+        <p>Find the workflows worth automating — and prove the case before anyone writes code.</p>
+        <ul>
+          <li>Structured process discovery sessions</li>
+          <li>AI maturity diagnostic &amp; change readiness</li>
+          <li>Automation intake scoring across your portfolio</li>
+          <li>Business case documents with owners and numbers</li>
+        </ul>
+        <a class="pill-link" href="#assessment">Start free: check your AI maturity →</a>
+      </div>
+      <div class="card">
+        <span class="kicker">PILLAR 02 · FLAGSHIP</span><h3>Agentic Pods</h3>
+        <p>A Forward Deployed Pod ships one bounded workflow to governed production on your stack.</p>
+        <ul>
+          <li>Embedded 4-role delivery pod</li>
+          <li>Human authority and controls designed in</li>
+          <li>Production support &amp; industry accelerators</li>
+          <li>Explicit ownership transfer gate</li>
+        </ul>
+        <a class="pill-link" href="#pod">How the Pod works →</a>
+      </div>
+      <div class="card">
+        <span class="kicker">PILLAR 03</span><h3>Employee AI Engine</h3>
+        <p>Structured enablement and change management that turn tool licenses into working practice.</p>
+        <ul>
+          <li>Executive AI strategy &amp; practitioner training (101/201)</li>
+          <li>IT fluency bootcamps &amp; team workflow design</li>
+          <li>Change readiness, adoption coaching &amp; communications</li>
+          <li>Responsible AI governance, embedded to self-sustaining</li>
+        </ul>
+        <a class="pill-link" href="#contact">Talk enablement →</a>
+      </div>
+    </div>
+
+    <!-- Ways to start (board addition): three bounded, low-risk entry
+         engagements. No published pricing — scope derives from the work. -->
+    <div class="ways">
+      <div class="ways-head">
+        <h3>Three low-risk ways to start</h3>
+        <span>Bounded diagnostics that stand on their own — and tell you exactly what to do next.</span>
+      </div>
+      <div class="ways-grid">
+        <div class="way">
+          <span class="wk">DIAGNOSTIC</span>
+          <b>AI Change Readiness Assessment</b>
+          <p>Gauge whether your organization will adopt what you build — managers, incentives, and workflow friction — before committing to an automation program.</p>
+        </div>
+        <div class="way">
+          <span class="wk">GOVERNANCE SPRINT</span>
+          <b>Responsible AI Governance Sprint</b>
+          <p>A NIST AI RMF–aligned governance baseline — named authorities, review gates, audit trail — delivered in four to six weeks.</p>
+        </div>
+        <div class="way">
+          <span class="wk">DIAGNOSTIC</span>
+          <b>SaaS Rationalization</b>
+          <p>Our method typically identifies 15–22% redundant SaaS spend — a self-funding first engagement your CFO will forward.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== POD ===================== -->
+<section class="sec" id="pod" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">The Pod</span>
+      <h2>Three specialists in the work. One Orchestrator clearing the path.</h2>
+      <p>The Pod works inside your team, on the stack you already run, until the system is live and your people can run it without us.</p>
+    </div>
+    <div class="grid4">
+      <div class="card" style="background:var(--paper)"><span class="kicker">ROLE 01</span><h3>Analyst</h3><p>Learns the workflow as operators actually run it — exceptions, workarounds, and the judgment behind each decision.</p></div>
+      <div class="card" style="background:var(--paper)"><span class="kicker">ROLE 02</span><h3>Designer</h3><p>Turns observed reality into a testable future state before software hardens assumptions nobody accepted.</p></div>
+      <div class="card" style="background:var(--paper)"><span class="kicker">ROLE 03</span><h3>Developer</h3><p>Builds the smallest connected system that runs the governed workflow in your target environment.</p></div>
+      <div class="card" style="background:var(--paper);border-left:4px solid var(--teal)"><span class="kicker">ROLE 04</span><h3>Orchestrator</h3><p>Clears the organizational path — owners, access, cross-team dependencies, and decisions that would otherwise stall delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="sec" id="process" style="background:var(--white)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">How an engagement runs</span>
+      <h2>Four phases. One controlled shipment.</h2>
+      <p>Each phase ships a named artifact and has an explicit exit condition. You always know what's done, what's next, and what we need from you.</p>
+    </div>
+    <div class="grid4">
+      <div class="card phase"><span class="num">01</span><h3>Discover</h3><p>Map the workflow as it actually operates — exceptions, evidence, decision rights — and pick the first build target.</p>
+        <div class="meta-row"><div><span>Ships</span><b>Observed-state dossier</b></div></div>
+        <div class="meta-row"><div><span>Exit</span><b>Shared build target, agreed by your owner</b></div></div></div>
+      <div class="card phase"><span class="num">02</span><h3>Design</h3><p>Turn observed reality into a tested future state: prototypes, human-authority matrix, controls, release boundary.</p>
+        <div class="meta-row"><div><span>Ships</span><b>Production design spec</b></div></div>
+        <div class="meta-row"><div><span>Exit</span><b>Named authorities approve the release boundary</b></div></div></div>
+      <div class="card phase"><span class="num">03</span><h3>Build &amp; Deploy</h3><p>Ship the smallest connected system that runs the workflow — with checkpoints, runbook, and rollback path.</p>
+        <div class="meta-row"><div><span>Ships</span><b>Governed production release</b></div></div>
+        <div class="meta-row"><div><span>Exit</span><b>Live workflow with named human authority</b></div></div></div>
+      <div class="card phase"><span class="num">04</span><h3>Optimize &amp; Scale</h3><p>Operate long enough to separate improvement from assumption, transfer ownership, and decide where reuse is justified.</p>
+        <div class="meta-row"><div><span>Ships</span><b>Ownership &amp; scale record</b></div></div>
+        <div class="meta-row"><div><span>Exit</span><b>Your team runs and improves the system</b></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== THE COMPOUNDING SYSTEM (board addition) ===================== -->
+<section class="sec" id="platform">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">After the first workflow</span>
+      <h2>Start with one workflow. Grow on your terms.</h2>
+      <p>The Pod is where every Fulcrum relationship starts — and everything we do is built so each engagement makes the next one faster, safer, and more yours.</p>
+    </div>
+    <div class="flow-grid">
+      <div class="flow">
+        <span class="fnum">01 · PROVE</span>
+        <h3>One workflow, in production</h3>
+        <p>A Forward Deployed Pod ships one bounded workflow to governed production — the proof point every enterprise AI program needs first.</p>
+        <div class="fmap">Agentic Pods · Production Support</div>
+      </div>
+      <div class="flow">
+        <span class="fnum">02 · SEE</span>
+        <h3>The whole portfolio, visible</h3>
+        <p>Intake scoring, an automation backlog with owners, and executive dashboards — so the next workflow is chosen on evidence, not enthusiasm.</p>
+        <div class="fmap">Portfolio intake &amp; governance</div>
+      </div>
+      <div class="flow">
+        <span class="fnum">03 · SCALE</span>
+        <h3>The next ones, faster</h3>
+        <p>The second and third workflows ship on the patterns, controls, and accelerators proven by the first — including pre-built packages for claims, supply chain, and SaaS rationalization.</p>
+        <div class="fmap">Accelerators &amp; productized methods</div>
+      </div>
+      <div class="flow">
+        <span class="fnum">04 · SUSTAIN</span>
+        <h3>Your people, running it</h3>
+        <p>Training, change management, and — only where you choose it — managed operations. The capability ends up inside your organization, not on our invoice.</p>
+        <div class="fmap">Employee AI Engine · Managed operations, optional</div>
+      </div>
+    </div>
+    <p class="flow-close">The first workflow is the engagement. <em>The system it compounds into is the relationship.</em></p>
+    <p class="flow-note">Every expansion is a separate, evidence-led scope decision — never an automatic subscription.</p>
+  </div>
+</section>
+
+<!-- ===================== ASSESSMENT ===================== -->
+<section class="sec" id="assessment">
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="sec-head">
+      <span class="eyebrow">Free · 3 minutes · No email required</span>
+      <h2>Where does your organization actually stand on AI?</h2>
+      <p>Answer nine questions. Get a maturity matrix across seven capability dimensions, see how you compare with typical organizations in your industry, and download a branded report you can share internally.</p>
+    </div>
+
+    <div class="assess-shell" id="assessShell">
+      <div class="assess-top" aria-live="polite">
+        <span id="stepLabel">AI MATURITY DIAGNOSTIC · QUESTION 1 OF 9</span>
+        <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+        <span id="stepPct">0%</span>
+      </div>
+
+      <!-- QUESTIONS -->
+      <div class="assess-body" id="quizBody">
+        <div class="q-card" id="qCard" aria-live="polite"></div>
+        <div class="q-card assess-nav">
+          <button class="btn btn-ghost" id="btnBack" type="button">← Back</button>
+          <button class="btn btn-primary" id="btnNext" type="button" disabled>Continue →</button>
+        </div>
+      </div>
+
+      <!-- RESULTS -->
+      <div class="assess-body" id="resultsBody" style="display:none">
+
+        <div class="res-stage">
+          <div class="gauge">
+            <svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true">
+              <circle cx="56" cy="56" r="48" fill="none" stroke="#24405F" stroke-width="9"/>
+              <circle id="gaugeArc" cx="56" cy="56" r="48" fill="none" stroke="#2BB39A" stroke-width="9" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6"/>
+            </svg>
+            <div class="gv"><div><b id="scoreNum">0.0</b><span>/ 4.0</span></div></div>
+          </div>
+          <div>
+            <span class="eyebrow" id="stageEyebrow">YOUR AI MATURITY STAGE</span>
+            <h3 id="stageName">—</h3>
+            <p id="stageDesc">—</p>
+          </div>
+        </div>
+
+        <div class="res-block">
+          <h4>Your maturity matrix</h4>
+          <p class="sub" id="matrixSub">Seven capability dimensions, four maturity levels. Your position vs. what's typical in your industry.</p>
+          <div class="legend"><span class="you"><i></i>Your organization</span><span class="ind"><i></i>Industry typical</span></div>
+          <div style="overflow-x:auto">
+            <table class="matrix" id="matrixTable">
+              <thead><tr><th scope="col">Dimension</th><th scope="col">L1 · Nascent</th><th scope="col">L2 · Emerging</th><th scope="col">L3 · Operational</th><th scope="col">L4 · Leading</th></tr></thead>
+              <tbody id="matrixBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="res-block bars">
+          <h4>Dimension scores vs. industry</h4>
+          <p class="sub">Teal bar = you. Gold marker = typical level for your industry.</p>
+          <div id="barsWrap"></div>
+        </div>
+
+        <div class="res-block">
+          <h4>What you're missing today</h4>
+          <p class="sub">Your three largest gaps against industry-typical maturity — where competitors are likely already ahead.</p>
+          <div class="gap-grid" id="gapsWrap"></div>
+        </div>
+
+        <div class="res-block">
+          <h4>How Fulcrum closes these gaps</h4>
+          <p class="sub">Each gap maps to a Fulcrum workstream. High level here — a scoping conversation makes it concrete.</p>
+          <div class="gap-grid" id="helpWrap"></div>
+        </div>
+
+        <div class="res-block">
+          <h4>Download your report</h4>
+          <p class="sub">Optionally add your name and company to personalize it. Nothing is sent anywhere — the report is generated in your browser.</p>
+          <div class="persona">
+            <input type="text" id="pName" placeholder="Your name (optional)" aria-label="Your name">
+            <input type="text" id="pCompany" placeholder="Company (optional)" aria-label="Company">
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px">
+            <button class="btn btn-primary" id="btnDownload" type="button">Download maturity report</button>
+            <button class="btn btn-ghost" id="btnRestart" type="button">Retake assessment</button>
+          </div>
+          <p class="privacy-note">Runs entirely in your browser · No answers are stored or transmitted</p>
+        </div>
+
+        <div class="res-cta">
+          <div>
+            <h4>Walk through your results with us</h4>
+            <p id="resCtaCopy">Jeff Czischke, Co-Founder &amp; Client Strategy, will take you from this high-level view to a concrete first workflow — usually in one 30-minute call.</p>
+          </div>
+          <div class="btns">
+            <a class="btn btn-primary" data-booking="assessment-results" href="#contact">Book a scoping call</a>
+            <a class="btn btn-ghost" id="mailJeff" href="mailto:jeff.czischke@fulcrumlabsinc.com?subject=AI%20Maturity%20Assessment%20follow-up">Email Jeff Czischke</a>
+          </div>
+        </div>
+
+        <p class="disclaimer">Benchmarks are directional, drawn from published industry research (e.g., large-scale enterprise AI adoption surveys), and are refined during a Fulcrum discovery engagement. This assessment is a conversation-starting diagnostic, not an audit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROOF ===================== -->
+<section class="sec" id="proof">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Proof &amp; evidence</span>
+      <h2>We publish research and method — not invented client numbers.</h2>
+      <p>Third-party research, our founding team's delivery record, and anonymized delivery narratives. References available under NDA.</p>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><b>55%</b><span>faster task completion with AI pair programming in controlled studies</span><span class="src">GITHUB / MICROSOFT RESEARCH</span></div>
+      <div class="stat"><b>~75%</b><span>reduction in pull-request cycle time reported at scale</span><span class="src">DUOLINGO ENGINEERING</span></div>
+      <div class="stat"><b>15–22%</b><span>redundant SaaS spend our rationalization method typically identifies</span><span class="src">FULCRUM DELIVERY METHOD</span></div>
+      <div class="stat"><b>4 wks</b><span>typical time from first observation to an approved build target in a Pod engagement</span><span class="src">FULCRUM DELIVERY METHOD</span></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <span class="kicker">DELIVERY NARRATIVE · ANONYMIZED</span>
+        <h3>Consumer products · Master data operations</h3>
+        <p><span class="ph">[PLACEHOLDER #5 — Dushan: anonymized narrative, confidentiality-cleared — workflow taken on, what shipped, what the client team now owns.]</span></p>
+      </div>
+      <div class="card">
+        <span class="kicker">DELIVERY NARRATIVE · ANONYMIZED</span>
+        <h3>Education services · Enterprise AI enablement</h3>
+        <p><span class="ph">[PLACEHOLDER #5 — Dushan: anonymized narrative — discovery POC scope, enablement program, outcome framing.]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FIT ===================== -->
+<section class="sec fit" id="fit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Fit check</span>
+      <h2>A Pod is a precise mechanism, not a universal answer.</h2>
+      <p>We'd rather tell you early. A wrong fit now can become a strong fit once the boundary or ownership path is resolved.</p>
+    </div>
+    <div class="grid2">
+      <div class="card right"><span class="kicker">A POD IS RIGHT WHEN…</span>
+        <ul>
+          <li><b>One workflow is named</b> — clear boundary, expensive constraint, accountable owner.</li>
+          <li><b>Observed reality matters</b> — exceptions and judgment calls must be understood before design.</li>
+          <li><b>There's a path to the work</b> — people, systems, and reviewers are accessible for the bounded scope.</li>
+          <li><b>Production is the real goal</b> — you intend to deploy, accept, and operate, not stop at a prototype.</li>
+        </ul>
+      </div>
+      <div class="card wrong"><span class="kicker">CHOOSE SOMETHING ELSE WHEN…</span>
+        <ul>
+          <li><b>The need is enterprise-wide strategy</b> — narrow to one workflow first (Discovery can help).</li>
+          <li><b>A standard product already solves it</b> — configure and adopt; don't build bespoke.</li>
+          <li><b>The ask is open-ended capacity</b> — that's staff augmentation, and we'll say so.</li>
+          <li><b>Nobody can approve or own</b> — without named authority and access, the work can't move responsibly.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ENGAGEMENT BOUNDARIES ===================== -->
+<section class="sec" id="engagement" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Engagement boundaries</span>
+      <h2>A defined entry. One delivery boundary. An explicit transfer gate.</h2>
+      <p>Scope follows the work, not a preset tier. These boundaries are visible before the engagement begins and change only through an explicit scope decision.</p>
+    </div>
+
+    <div class="bound-flow">
+      <div class="card" style="background:var(--paper)">
+        <span class="kicker">ENGAGEMENT ENTRY</span>
+        <h3>One named operating workflow</h3>
+        <p>A named owner, a consequential operating constraint, and access to the people and evidence that show how the work actually happens.</p>
+      </div>
+      <div class="bound-arrow" aria-hidden="true">→</div>
+      <div class="card" style="background:var(--paper)">
+        <span class="kicker">ENGAGEMENT EXIT</span>
+        <h3>Client-operated production system</h3>
+        <p>A bounded release with accepted operating evidence, source and deployment assets, controls, a runbook, and a named client owner.</p>
+      </div>
+    </div>
+
+    <div class="grid3">
+      <div class="card">
+        <span class="kicker">WHAT'S INCLUDED</span>
+        <h3>The full path to production</h3>
+        <ul>
+          <li>Observed-state workflow evidence and exception inventory</li>
+          <li>Tested future-state design with human authority and escalation paths</li>
+          <li>Connected implementation, controls, and controlled deployment</li>
+          <li>Source, runbook, improvement backlog, and ownership handoff</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="kicker">WHAT'S NOT</span>
+        <h3>Default exclusions</h3>
+        <ul>
+          <li>Enterprise-wide transformation programs or open-ended strategy mandates</li>
+          <li>Core platform replacement unless the agreed workflow requires it</li>
+          <li>Unbounded data remediation or unrelated backlog delivery</li>
+          <li>Indefinite outsourced operation or automatic expansion into new workflows</li>
+        </ul>
+      </div>
+      <div class="card" style="border-top:4px solid var(--teal)">
+        <span class="kicker">TRANSFER GATE</span>
+        <h3>Where ownership moves to you</h3>
+        <p>Formal transfer happens when the agreed release evidence, access, source and deployment assets, controls, and runbook are accepted by your named owner. After deployment, we observe the release through the acceptance period, resolve in-boundary defects, and leave a prioritized improvement record. Continued support or another workflow is a separate, evidence-led scope decision — never an automatic subscription.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPARISON ===================== -->
+<section class="sec" id="compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Compared with alternatives</span>
+      <h2>Choose the mechanism that matches the job.</h2>
+      <p>The Pod isn't a universal replacement. Each alternative works when its starting conditions match the work — this is where they differ.</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr-only">Dimension</span></th>
+            <th scope="col" class="pod">The Fulcrum Pod</th>
+            <th scope="col">Traditional consulting</th>
+            <th scope="col">Staff augmentation</th>
+            <th scope="col">SaaS platform</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="rowlab">Starting point</td>
+            <td class="pod">One named workflow with a consequential constraint</td>
+            <td>A strategic question or decision gap</td>
+            <td>A capacity gap inside an existing team</td>
+            <td>A repeatable need an existing product covers</td>
+          </tr>
+          <tr>
+            <td class="rowlab">Accountability</td>
+            <td class="pod">One bounded production system and an accepted ownership transfer</td>
+            <td>Quality of the analysis and recommendation</td>
+            <td>Individual contribution inside client-managed priorities</td>
+            <td>Vendor owns the platform; you own selection, adoption, operation</td>
+          </tr>
+          <tr>
+            <td class="rowlab">Ownership</td>
+            <td class="pod">You receive the assets, controls, runbook, and operating path</td>
+            <td>You own the deliverables; implementation often stays separate</td>
+            <td>You own the work product and all delivery risk</td>
+            <td>You own data and configuration; the product stays the vendor's</td>
+          </tr>
+          <tr>
+            <td class="rowlab">Success measure</td>
+            <td class="pod">The workflow runs in production and your team can operate and improve it</td>
+            <td>A defensible direction leadership can act on</td>
+            <td>More throughput in a system you already run</td>
+            <td>Adoption of a standardized capability with acceptable fit</td>
+          </tr>
+          <tr>
+            <td class="rowlab">Duration</td>
+            <td class="pod">Bounded by the workflow and exit conditions</td>
+            <td>Project-based, ends at a recommendation</td>
+            <td>Open-ended, tied to demand and budget</td>
+            <td>Ongoing subscription</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px">Each of these is the right answer for some jobs — including jobs we'll point you toward instead of a Pod. See the <a href="#fit">fit check</a>.</p>
+  </div>
+</section>
+
+<!-- ===================== GOVERNANCE ===================== -->
+<section class="sec gov" id="governance">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Enterprise readiness</span>
+      <h2>Control the work before asking the work to scale.</h2>
+      <p>A Pod operates inside client-approved boundaries. Six controls define what's constrained, who decides, and what record makes it reviewable.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><span class="kicker">CONTROL 01</span><h3>Access</h3><p>Only the systems, data, and permissions the agreed workflow requires. Your owners grant, change, and revoke.</p></div>
+      <div class="card"><span class="kicker">CONTROL 02</span><h3>Human authority</h3><p>Every judgment call, exception, and material action keeps a named accountable human — identified before automation.</p></div>
+      <div class="card"><span class="kicker">CONTROL 03</span><h3>Auditability</h3><p>Decisions, changes, approvals, and releases stay reviewable in your record system, with retention you define.</p></div>
+      <div class="card"><span class="kicker">CONTROL 04</span><h3>Deployment</h3><p>Changes move only through your approved environment, test, acceptance, release, and rollback path.</p></div>
+      <div class="card"><span class="kicker">CONTROL 05</span><h3>Security</h3><p>Architecture, data handling, secrets, and egress follow requirements agreed with your security and technology owners.</p></div>
+      <div class="card"><span class="kicker">CONTROL 06</span><h3>Ownership</h3><p>Source, deployment assets, controls, and runbooks transfer to a named client owner at the engagement's transfer gate.</p></div>
+    </div>
+    <div style="margin-top:28px">
+      <!-- [PLACEHOLDER #10 — Dushan]: swap to the control-matrix PDF link once
+           adapted from Security Controls Statement v1.3. Mailto until then —
+           no dead buttons in production (board red line). -->
+      <a class="btn btn-outline" data-track="cta_control_matrix" href="mailto:jeff.czischke@fulcrumlabsinc.com?subject=Request%3A%20Fulcrum%20control%20matrix">Request the full control matrix</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">FAQ</span>
+      <h2>Questions worth answering before the work starts.</h2>
+    </div>
+    <details class="faq"><summary>How quickly can one workflow reach production?</summary><div class="fa">Typical bounded engagements run <span class="ph">[PLACEHOLDER — confirm: 8–14 weeks]</span> from first observation to accepted release. The driver is access sequencing and exception complexity — not headcount. Phase 1 alone usually produces an approved build target within four weeks.</div></details>
+    <details class="faq"><summary>What do IT and security need to approve?</summary><div class="fa">The access map, data classes, environment path, and release gates. All of it is defined in Phase 2 and reviewed by your named owners before any build starts — so security review is designed in, not bolted on.</div></details>
+    <details class="faq"><summary>Do we have to replace our existing systems?</summary><div class="fa">No. Pods build on the stack you already run. New components enter only where the agreed workflow requires them, and platform replacement happens only through an explicit scope decision.</div></details>
+    <details class="faq"><summary>How autonomous are the agents?</summary><div class="fa">As autonomous as your control owners decide, per decision — not per system. Judgment calls, policy exceptions, and material actions are identified before automation, and each keeps a named human authority with approval, override, and stop rights.</div></details>
+    <details class="faq"><summary>What does our team need to provide?</summary><div class="fa">One workflow owner, access to operators and representative exceptions, and reviewers for the design and release gates. The Orchestrator sequences all of it so your team isn't coordinating the engagement themselves.</div></details>
+    <details class="faq"><summary>How is the engagement priced?</summary><div class="fa">Scope derives from workflow complexity — participating owners, exception variety, integrations, and control requirements — not a package tier. <span class="ph">[PLACEHOLDER #8 — Jeff: confirm commercial framing — fixed-bid options after discovery?]</span></div></details>
+    <details class="faq"><summary>What do we own and operate after deployment?</summary><div class="fa">Source, deployment assets, controls, runbook, and the prioritized improvement backlog. Formal transfer happens at the agreed gate with a named client owner. Third-party products keep their own licenses.</div></details>
+    <details class="faq"><summary>How are exceptions handled?</summary><div class="fa">They're inventoried during Discovery, designed into the system in Phase 2 with explicit escalation paths, and remain observable in production — because exceptions are where automation usually breaks, so we treat them as first-class scope.</div></details>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="sec" id="about" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">About</span>
+      <h2>A founder-led firm. The people who sell are the people who deliver.</h2>
+      <p>Fulcrum AI Labs Inc. is a Delaware C-Corp based in Los Angeles, founded by three operators who ship — 490+ automations, 325K+ recaptured hours, and 2,000+ trained practitioners across their enterprise careers.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="avatar">JC</div>
+        <span class="kicker">CO-FOUNDER · CLIENT STRATEGY</span>
+        <h3>Jeff Czischke</h3>
+        <p><span class="ph">[PLACEHOLDER #2 — 2-line bio]</span></p>
+        <p style="margin-top:10px"><a href="mailto:jeff.czischke@fulcrumlabsinc.com">jeff.czischke@fulcrumlabsinc.com</a><br><span class="ph">[PLACEHOLDER #2 — LinkedIn URL]</span></p>
+      </div>
+      <div class="card">
+        <div class="avatar">RB</div>
+        <span class="kicker">CO-FOUNDER · CTO</span>
+        <h3>Robert "RJ" Booth</h3>
+        <p><span class="ph">[PLACEHOLDER #2 — 2-line bio]</span></p>
+        <p style="margin-top:10px"><span class="ph">[PLACEHOLDER #2 — email]</span><br><span class="ph">[PLACEHOLDER #2 — LinkedIn URL]</span></p>
+      </div>
+      <div class="card">
+        <div class="avatar">D</div>
+        <span class="kicker">CO-FOUNDER · DELIVERY OPERATIONS</span>
+        <h3>Dushan <span class="ph">[PLACEHOLDER #2 — surname]</span></h3>
+        <p><span class="ph">[PLACEHOLDER #2 — 2-line bio]</span></p>
+        <p style="margin-top:10px"><span class="ph">[PLACEHOLDER #2 — email]</span><br><span class="ph">[PLACEHOLDER #2 — LinkedIn URL]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER / CONTACT ===================== -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="scope-strip">
+      <div><span class="sk">01 · DURING THE CALL</span><b>We pressure-test the workflow</b><p>Validate the owner and outcome, challenge the current constraint, trace the access and security path, and define the smallest release boundary worth operating.</p></div>
+      <div><span class="sk">02 · BRING TO THE CALL</span><b>The workflow, not a deck</b><p>The workflow owner or a close operator, one representative work artifact, one meaningful exception, and any known system or approval constraints.</p></div>
+      <div><span class="sk">03 · LEAVE WITH</span><b>A decision, either way</b><p>A fit decision, a preliminary boundary and unknowns record, and either a concrete next step — or a clear reason not to proceed.</p></div>
+    </div>
+    <div class="foot-cta">
+      <div>
+        <span class="eyebrow">Scoping conversation · 30 minutes</span>
+        <h2>Bring one workflow. Leave with a decision.</h2>
+        <p>We'll validate the owner and outcome, challenge the constraint, and define the smallest release boundary worth operating — or tell you clearly why not to proceed.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <a class="btn btn-primary" data-booking="footer" href="mailto:jeff.czischke@fulcrumlabsinc.com?subject=Scoping%20call%20request%20%E2%80%94%20Fulcrum%20AI%20Labs">Book a scoping call</a>
+        <a class="btn btn-ghost" href="mailto:jeff.czischke@fulcrumlabsinc.com">jeff.czischke@fulcrumlabsinc.com</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:14px"><span class="brand-mark">F</span><span class="brand-name">Fulcrum <span>AI Labs</span></span></a>
+        <p style="font-size:13px;margin-top:12px;max-width:280px">One bounded workflow. One governed path to a production system your team owns.</p>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#services">What we do</a><a href="#pod">The Pod</a><a href="#platform">The system</a><a href="#about">About</a><a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h5>Start</h5>
+        <a href="#assessment">AI maturity check</a><a href="#contact">Scope a workflow</a><a href="#engagement">Engagement boundaries</a><a href="#compare">Compare approaches</a><a href="#governance">Governance</a>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <span class="ph">[PLACEHOLDER #9 — Dushan: Privacy Policy — adapt Data Privacy Policy v1.2]</span>
+        <span class="ph" style="margin-top:6px">[PLACEHOLDER #9 — Dushan: Terms of Use]</span>
+        <p style="font-size:12px;margin-top:10px">Fulcrum AI Labs Inc. · Delaware C-Corp<br>Los Angeles, CA · <span class="ph">[PLACEHOLDER — address]</span></p>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Fulcrum AI Labs Inc. All rights reserved.</span>
+      <span><span class="ph">[PLACEHOLDER — company LinkedIn]</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/assessment.js"></script>
+</body>
+</html>
