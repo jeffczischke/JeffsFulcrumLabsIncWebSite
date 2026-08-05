@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Maturity Assessment — Fulcrum AI Labs</title>
+<meta name="description" content="Free 3-minute AI maturity assessment: nine questions, seven capability dimensions, an industry benchmark comparison, and a downloadable branded report. No email required.">
+<!-- [PLACEHOLDER #4 — RJ]: confirm domain for canonical + og:url -->
+<link rel="canonical" href="https://fulcrumlabsinc.com/assessment.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Maturity Assessment — Fulcrum AI Labs">
+<meta property="og:description" content="Free 3-minute AI maturity assessment: nine questions, seven capability dimensions, an industry benchmark comparison, and a downloadable branded report. No email required.">
+<meta property="og:url" content="https://fulcrumlabsinc.com/assessment.html">
+<!-- [PLACEHOLDER — OG image, requirements §6] -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav aria-label="Main">
+  <div class="nav-in">
+    <a class="brand" href="index.html" aria-label="Fulcrum AI Labs home">
+      <!-- [PLACEHOLDER #1 — Dushan]: final logo/wordmark SVG -->
+      <span class="brand-mark">F</span>
+      <span class="brand-name">Fulcrum <span>AI Labs</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="what-we-do.html">What we do</a>
+      <a href="the-pod.html">The Pod</a>
+      <a href="the-system.html">The system</a>
+      <a href="proof.html">Proof</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html">About</a>
+      <a class="nav-cta" href="assessment.html" data-track="cta_nav_assessment">Check your AI maturity</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== ASSESSMENT ===================== -->
+<section class="sec" id="assessment">
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="sec-head">
+      <span class="eyebrow">Free · 3 minutes · No email required</span>
+      <h2>Where does your organization actually stand on AI?</h2>
+      <p>Answer nine questions. Get a maturity matrix across seven capability dimensions, see how you compare with typical organizations in your industry, and download a branded report you can share internally.</p>
+    </div>
+
+    <div class="assess-shell" id="assessShell">
+      <div class="assess-top" aria-live="polite">
+        <span id="stepLabel">AI MATURITY DIAGNOSTIC · QUESTION 1 OF 9</span>
+        <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+        <span id="stepPct">0%</span>
+      </div>
+
+      <!-- QUESTIONS -->
+      <div class="assess-body" id="quizBody">
+        <div class="q-card" id="qCard" aria-live="polite"></div>
+        <div class="q-card assess-nav">
+          <button class="btn btn-ghost" id="btnBack" type="button">← Back</button>
+          <button class="btn btn-primary" id="btnNext" type="button" disabled>Continue →</button>
+        </div>
+      </div>
+
+      <!-- RESULTS -->
+      <div class="assess-body" id="resultsBody" style="display:none">
+
+        <div class="res-stage">
+          <div class="gauge">
+            <svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true">
+              <circle cx="56" cy="56" r="48" fill="none" stroke="#24405F" stroke-width="9"/>
+              <circle id="gaugeArc" cx="56" cy="56" r="48" fill="none" stroke="#2BB39A" stroke-width="9" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6"/>
+            </svg>
+            <div class="gv"><div><b id="scoreNum">0.0</b><span>/ 4.0</span></div></div>
+          </div>
+          <div>
+            <span class="eyebrow" id="stageEyebrow">YOUR AI MATURITY STAGE</span>
+            <h3 id="stageName">—</h3>
+            <p id="stageDesc">—</p>
+          </div>
+        </div>
+
+        <div class="res-block">
+          <h4>Your maturity matrix</h4>
+          <p class="sub" id="matrixSub">Seven capability dimensions, four maturity levels. Your position vs. what's typical in your industry.</p>
+          <div class="legend"><span class="you"><i></i>Your organization</span><span class="ind"><i></i>Industry typical</span></div>
+          <div style="overflow-x:auto">
+            <table class="matrix" id="matrixTable">
+              <thead><tr><th scope="col">Dimension</th><th scope="col">L1 · Nascent</th><th scope="col">L2 · Emerging</th><th scope="col">L3 · Operational</th><th scope="col">L4 · Leading</th></tr></thead>
+              <tbody id="matrixBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="res-block bars">
+          <h4>Dimension scores vs. industry</h4>
+          <p class="sub">Teal bar = you. Gold marker = typical level for your industry.</p>
+          <div id="barsWrap"></div>
+        </div>
+
+        <div class="res-block">
+          <h4>What you're missing today</h4>
+          <p class="sub">Your three largest gaps against industry-typical maturity — where competitors are likely already ahead.</p>
+          <div class="gap-grid" id="gapsWrap"></div>
+        </div>
+
+        <div class="res-block">
+          <h4>How Fulcrum closes these gaps</h4>
+          <p class="sub">Each gap maps to a Fulcrum workstream. High level here — a scoping conversation makes it concrete.</p>
+          <div class="gap-grid" id="helpWrap"></div>
+        </div>
+
+        <div class="res-block">
+          <h4>Download your report</h4>
+          <p class="sub">Optionally add your name and company to personalize it. Nothing is sent anywhere — the report is generated in your browser.</p>
+          <div class="persona">
+            <input type="text" id="pName" placeholder="Your name (optional)" aria-label="Your name">
+            <input type="text" id="pCompany" placeholder="Company (optional)" aria-label="Company">
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px">
+            <button class="btn btn-primary" id="btnDownload" type="button">Download maturity report</button>
+            <button class="btn btn-ghost" id="btnRestart" type="button">Retake assessment</button>
+          </div>
+          <p class="privacy-note">Runs entirely in your browser · No answers are stored or transmitted</p>
+        </div>
+
+        <div class="res-cta">
+          <div>
+            <h4>Walk through your results with us</h4>
+            <p id="resCtaCopy">Jeff Czischke, Co-Founder &amp; Client Strategy, will take you from this high-level view to a concrete first workflow — usually in one 30-minute call.</p>
+          </div>
+          <div class="btns">
+            <a class="btn btn-primary" data-booking="assessment-results" href="#contact">Book a scoping call</a>
+            <a class="btn btn-ghost" id="mailJeff" href="mailto:jeff.czischke@fulcrumlabsinc.com?subject=AI%20Maturity%20Assessment%20follow-up">Email Jeff Czischke</a>
+          </div>
+        </div>
+
+        <p class="disclaimer">Benchmarks are directional, drawn from published industry research (e.g., large-scale enterprise AI adoption surveys), and are refined during a Fulcrum discovery engagement. This assessment is a conversation-starting diagnostic, not an audit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER / CONTACT ===================== -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="scope-strip">
+      <div><span class="sk">01 · DURING THE CALL</span><b>We pressure-test the workflow</b><p>Validate the owner and outcome, challenge the current constraint, trace the access and security path, and define the smallest release boundary worth operating.</p></div>
+      <div><span class="sk">02 · BRING TO THE CALL</span><b>The workflow, not a deck</b><p>The workflow owner or a close operator, one representative work artifact, one meaningful exception, and any known system or approval constraints.</p></div>
+      <div><span class="sk">03 · LEAVE WITH</span><b>A decision, either way</b><p>A fit decision, a preliminary boundary and unknowns record, and either a concrete next step — or a clear reason not to proceed.</p></div>
+    </div>
+    <div class="foot-cta">
+      <div>
+        <span class="eyebrow">Scoping conversation · 30 minutes</span>
+        <h2>Bring one workflow. Leave with a decision.</h2>
+        <p>We'll validate the owner and outcome, challenge the constraint, and define the smallest release boundary worth operating — or tell you clearly why not to proceed.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <a class="btn btn-primary" data-booking="footer" href="mailto:jeff.czischke@fulcrumlabsinc.com?subject=Scoping%20call%20request%20%E2%80%94%20Fulcrum%20AI%20Labs">Book a scoping call</a>
+        <a class="btn btn-ghost" href="mailto:jeff.czischke@fulcrumlabsinc.com">jeff.czischke@fulcrumlabsinc.com</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:14px"><span class="brand-mark">F</span><span class="brand-name">Fulcrum <span>AI Labs</span></span></a>
+        <p style="font-size:13px;margin-top:12px;max-width:280px">One bounded workflow. One governed path to a production system your team owns.</p>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="what-we-do.html">What we do</a><a href="the-pod.html">The Pod</a><a href="the-system.html">The system</a><a href="about.html">About</a><a href="faq.html">FAQ</a>
+      </div>
+      <div>
+        <h5>Start</h5>
+        <a href="assessment.html">AI maturity check</a><a href="#contact">Scope a workflow</a><a href="the-pod.html#engagement">Engagement boundaries</a><a href="the-pod.html#compare">Compare approaches</a><a href="proof.html#governance">Governance</a>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <span class="ph">[PLACEHOLDER #9 — Dushan: Privacy Policy — adapt Data Privacy Policy v1.2]</span>
+        <span class="ph" style="margin-top:6px">[PLACEHOLDER #9 — Dushan: Terms of Use]</span>
+        <p style="font-size:12px;margin-top:10px">Fulcrum AI Labs Inc. · Delaware C-Corp<br>Los Angeles, CA · <span class="ph">[PLACEHOLDER — address]</span></p>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Fulcrum AI Labs Inc. All rights reserved.</span>
+      <span><span class="ph">[PLACEHOLDER — company LinkedIn]</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/assessment.js"></script>
+</body>
+</html>
