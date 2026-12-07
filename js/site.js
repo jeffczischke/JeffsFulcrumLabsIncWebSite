@@ -2,17 +2,17 @@
    Fulcrum AI Labs — site behavior (nav, booking links, analytics)
    ============================================================ */
 
-/* [PLACEHOLDER #3 — Jeff]: set the live Calendly/Cal.com URL here.
+/* [PLACEHOLDER #3]: set the live Calendly/Cal.com URL here.
    Until it is set, every booking button falls back to a working
    mailto so no CTA is ever dead (requirements §1.2). */
 const BOOKING_URL = "";
 
 const BOOKING_FALLBACK =
-  "mailto:jeff.czischke@fulcrumlabsinc.com?subject=" +
+  "mailto:info@fulcrumlabsinc.com?subject=" +
   encodeURIComponent("Scoping call request — Fulcrum AI Labs");
 
 /* Analytics shim (§6): events buffer to dataLayer until a tool
-   (Plausible/Fathom/GA4 — placeholder #12, RJ) is wired in. */
+   (Plausible/Fathom/GA4 — placeholder #12) is wired in. */
 function track(event, props) {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push(Object.assign({ event: event, ts: Date.now() }, props || {}));
