@@ -48,7 +48,7 @@ const QUESTIONS = [
 ];
 
 /* Illustrative, directional industry benchmarks (level 1–4 per dimension).
-   [PLACEHOLDER #7 — RJ/Dushan]: validate against chosen published sources
+   [PLACEHOLDER #7]: validate against chosen published sources
    (e.g., McKinsey State of AI, Cisco AI Readiness Index) before launch. */
 const BENCHMARKS = {
   "Consumer Goods & Retail":        {strategy:2.4,data:2.2,tech:2.3,talent:2.0,governance:1.9,process:2.1,value:1.9},

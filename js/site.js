@@ -12,7 +12,7 @@ const BOOKING_FALLBACK =
   encodeURIComponent("Scoping call request — Fulcrum AI Labs");
 
 /* Analytics shim (§6): events buffer to dataLayer until a tool
-   (Plausible/Fathom/GA4 — placeholder #12, RJ) is wired in. */
+   (Plausible/Fathom/GA4 — placeholder #12) is wired in. */
 function track(event, props) {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push(Object.assign({ event: event, ts: Date.now() }, props || {}));
