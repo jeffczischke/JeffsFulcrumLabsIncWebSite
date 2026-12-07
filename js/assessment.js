@@ -249,7 +249,7 @@ function showResults(){
   // routes into the high-intent funnel with context)
   document.getElementById('resCtaCopy').textContent = R.stage.cta;
   const subj = encodeURIComponent(`AI Maturity Assessment follow-up — ${R.stage.name} stage (${R.industry})`);
-  document.getElementById('mailJeff').href = `mailto:jeff.czischke@fulcrumlabsinc.com?subject=${subj}`;
+  document.getElementById('mailTeam').href = `mailto:info@fulcrumlabsinc.com?subject=${subj}`;
 
   document.getElementById('assessShell').scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -341,8 +341,8 @@ document.getElementById('btnDownload').addEventListener('click',()=>{
       <div style="font-family:Georgia,serif;font-size:20px;font-weight:700;margin:6px 0">Ready to go deeper?</div>
       <div style="font-size:13.5px;color:#B9C8D6;line-height:1.6">${R.stage.cta}<br><br>
       A 30-minute conversation turns this report into a concrete first workflow, an owner, and a scoped path to production.<br><br>
-      <b style="color:#fff">Contact Jeff Czischke</b> — Co-Founder &amp; Client Strategy, Fulcrum AI Labs<br>
-      <a href="mailto:jeff.czischke@fulcrumlabsinc.com" style="color:#2BB39A;font-weight:700">jeff.czischke@fulcrumlabsinc.com</a></div>
+      <b style="color:#fff">Contact Fulcrum AI Labs</b><br>
+      <a href="mailto:info@fulcrumlabsinc.com" style="color:#2BB39A;font-weight:700">info@fulcrumlabsinc.com</a></div>
     </div>
 
     <p style="font-size:11px;color:#8CA096;margin-top:24px;line-height:1.7">Benchmarks are directional, drawn from published industry research, and refined during a Fulcrum discovery engagement. This assessment is a conversation-starting diagnostic, not an audit. Generated in your browser — no answers were stored or transmitted.<br>© 2026 Fulcrum AI Labs Inc. · Los Angeles, CA</p>
